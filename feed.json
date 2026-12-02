@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T17:04:31Z",
+ "updated": "2026-12-02T17:05:34Z",
  "opportunities": [
   {
    "id": "the-soul-xchange-hip-hop-soul-showcase-with-open-mic",
@@ -118,29 +118,29 @@
   "music": [
    {
     "platform": "Instagram",
-    "text": "{name}. {genres}, out of {based_in}. Bookings open now. {contact} to lock in a date."
+    "text": "{name} here. {genres} from {based_in}. Looking for the next stage to play. Message {contact}."
    },
    {
     "platform": "TikTok",
-    "text": "{based_in} {discipline} on the come up. {genres}. Booking now. {contact}."
+    "text": "New {discipline} from {based_in} bringing {genres}. Want me at your night? {contact}."
    },
    {
     "platform": "Booking bio",
-    "text": "{name} is a {discipline} making {genres}, based in {based_in} and available for bookings. For enquiries: {contact}."
+    "text": "{name} is a {based_in}-based {discipline} working in {genres}. Available for gigs, showcases and collaborations. Contact: {contact}."
    }
   ],
   "creative": [
    {
     "platform": "Instagram",
-    "text": "{name}, {discipline} based in {based_in}. Open to commissions and collaborations. {contact}."
+    "text": "{name}: {discipline} in {based_in}. Taking on new projects and open calls. {contact}."
    },
    {
     "platform": "TikTok",
-    "text": "{discipline} from {based_in}. {genres}. Open for work. {contact}."
+    "text": "{discipline} out of {based_in}, making {genres}. Let's work together. {contact}."
    },
    {
     "platform": "Booking bio",
-    "text": "{name} is a {discipline} based in {based_in}, working in {genres}. Available for projects. Enquiries: {contact}."
+    "text": "{name} is a {discipline} from {based_in} working across {genres}. Open to commissions, residencies and collaborations. Enquiries: {contact}."
    }
   ]
  }
