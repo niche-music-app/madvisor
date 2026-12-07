@@ -1,34 +1,6 @@
 {
- "updated": "2026-12-06T17:04:22Z",
+ "updated": "2026-12-07T17:04:43Z",
  "opportunities": [
-  {
-   "id": "sound-and-music-essentials-fund-round-five",
-   "name": "Sound and Music – Essentials Fund Round Five",
-   "type": "Grant / funding",
-   "disciplines": [
-    "Any musician"
-   ],
-   "genres": [],
-   "deadline": "2026-12-06",
-   "rolling": false,
-   "event_date": null,
-   "where": "UK-wide (online)",
-   "location": null,
-   "lat": null,
-   "lon": null,
-   "area_restriction": [
-    "UK"
-   ],
-   "min_age": 18,
-   "max_age": null,
-   "career_stages": [],
-   "requirements": "lived in the UK 2+ years; not in education; no previous Essentials grant",
-   "fee": "£250–£450",
-   "link": "https://soundandmusic.org/post/essentials-fund-round-five-registrations-now-open/",
-   "notes": "Small grant for making your own original music; register by 23:59 GMT. Catch: random draw of 50, then full application 14/12–10/01; 18+, in UK 2+ yrs, not in education, no previous Essentials grant.",
-   "verified": "2026-11-18",
-   "added": "2026-11-18"
-  },
   {
    "id": "verb-t-live-billy-s-freestyle-open-mic",
    "name": "Verb T – Live @ Billy's (freestyle open mic)",
