@@ -1,34 +1,6 @@
 {
- "updated": "2026-12-11T17:04:26Z",
+ "updated": "2026-12-12T17:04:28Z",
  "opportunities": [
-  {
-   "id": "verb-t-live-billy-s-freestyle-open-mic",
-   "name": "Verb T – Live @ Billy's (freestyle open mic)",
-   "type": "Gig",
-   "disciplines": [
-    "Rapper / MC"
-   ],
-   "genres": [
-    "hip hop"
-   ],
-   "deadline": null,
-   "rolling": false,
-   "event_date": "2026-12-11",
-   "where": "Billy Bootleggers, 13–15 Weekday Cross, Nottingham NG1 2GB",
-   "location": "Billy Bootleggers, 13–15 Weekday Cross, Nottingham NG1 2GB",
-   "lat": 52.951655,
-   "lon": -1.145709,
-   "area_restriction": [],
-   "min_age": null,
-   "max_age": null,
-   "career_stages": [],
-   "requirements": "",
-   "fee": "",
-   "link": "https://beatstorapon.com/event/verb-t-live-billy-s-6ada051c9f1bb794c97c6f50",
-   "notes": "Nottingham hip hop night with an open-mic freestyle session at the start (show 7:30pm) – local exposure. Catch: no sign-up process or deadline stated; turn up on the night.",
-   "verified": "2026-11-18",
-   "added": "2026-11-18"
-  },
   {
    "id": "the-great-escape-2027-artist-applications",
    "name": "The Great Escape 2027 – Artist Applications",
